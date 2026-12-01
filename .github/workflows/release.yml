@@ -1,0 +1,61 @@
+# Al subir una etiqueta vX.Y.Z: compila, prueba, empaqueta y crea la release.
+# Lanzado a mano (Actions, "Run workflow") hace todo menos publicar.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      # Acciones fijadas por commit: una etiqueta ajena que cambie no altera la compilación.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Leer la versión y compararla con la etiqueta
+        run: |
+          $v = dotnet msbuild src/TuGuiador -getProperty:Version
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          if ($env:GITHUB_REF_TYPE -eq 'tag' -and $env:GITHUB_REF_NAME -ne "v$v") {
+            throw "La etiqueta $env:GITHUB_REF_NAME no coincide con la versión $v del proyecto."
+          }
+          "VERSION=$v" >> $env:GITHUB_ENV
+
+      - name: Compilar
+        run: dotnet build -warnaserror
+
+      - name: Probar
+        run: dotnet test --no-build
+
+      - name: Empaquetar
+        run: |
+          dotnet publish src/TuGuiador -c Release -r win-x64 --self-contained -o publicar/win-x64 `
+            -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true `
+            -p:EnableCompressionInSingleFile=true -p:DebugType=none
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $zip = "TuGuiador-$env:VERSION-win-x64.zip"
+          Compress-Archive publicar/win-x64/TuGuiador.exe, LICENSE, README.md "publicar/$zip"
+          $hash = (Get-FileHash "publicar/$zip" -Algorithm SHA256).Hash.ToLower()
+          "$hash  $zip" | Set-Content -Encoding ascii "publicar/$zip.sha256"
+          "ZIP=$zip" >> $env:GITHUB_ENV
+          "HASH=$hash" >> $env:GITHUB_ENV
+
+      - name: Crear la release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create $env:GITHUB_REF_NAME "publicar/$env:ZIP" "publicar/$env:ZIP.sha256" `
+            --verify-tag --title "Tu guiador $env:VERSION" --generate-notes `
+            --notes "SHA-256 de ``$env:ZIP``: ``$env:HASH``"
