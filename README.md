@@ -17,7 +17,7 @@ El ejecutable **no está firmado**, así que la primera vez Windows puede mostra
 Para comprobar que la descarga es la publicada, compara su huella SHA-256 con la del archivo `.sha256` de la misma versión. En PowerShell, desde la carpeta de la descarga:
 
 ```powershell
-Get-FileHash .\TuGuiador-0.1.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\TuGuiador-*-win-x64.zip -Algorithm SHA256
 ```
 
 Para actualizar, sustituye `TuGuiador.exe` por el nuevo. Tus recorridos no están en esa carpeta y no se tocan.
@@ -114,7 +114,7 @@ Antes de proponer cambios, lee [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Las releases las crea GitHub Actions (`.github/workflows/release.yml`) al subir una etiqueta. Cambiando `0.2.0` por la versión que toque:
 
-1. En una rama, pon la versión en `<Version>` de `src/TuGuiador/TuGuiador.csproj` y en la orden de comprobación de la huella de este README, haz commit y fusiona en `main`.
+1. Comprueba que `<Version>` de `src/TuGuiador/TuGuiador.csproj` es la versión que vas a publicar. Si no, cámbiala en una rama, haz commit y fusiona en `main`.
 2. Repasa la lista de `plan.md` con un lector de pantalla. La acción compila y prueba, pero no sustituye a esa revisión.
 3. Desde `main`, sin cambios pendientes, crea la etiqueta y súbela junto con el código:
    ```powershell
@@ -123,6 +123,7 @@ Las releases las crea GitHub Actions (`.github/workflows/release.yml`) al subir 
    ```
 4. En la pestaña **Actions** del repositorio, espera a que termine **Release**. Compila, pasa las pruebas, genera el zip y su huella SHA-256, y crea la release con las novedades.
 5. Descarga el zip publicado y prueba el ejecutable. Si quieres, edita las notas de la release.
+6. En una rama, sube `<Version>` a la siguiente versión y fusiona en `main`, para dejarlo preparado.
 
 La etiqueta tiene que coincidir con la versión del proyecto (`v0.2.0` con `0.2.0`); si no, la acción falla sin publicar nada. Para ensayar sin publicar, lanza **Release** a mano desde Actions con **Run workflow**.
 
