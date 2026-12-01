@@ -52,7 +52,8 @@ jobs:
           "HASH=$hash" >> $env:GITHUB_ENV
 
       - name: Crear la release
-        if: github.ref_type == 'tag'
+        # Solo al subir una etiqueta: lanzado a mano no publica, ni siquiera sobre una etiqueta.
+        if: github.event_name == 'push' && github.ref_type == 'tag'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
