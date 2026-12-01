@@ -1,0 +1,59 @@
+name: Incidencia
+description: Informar de un problema o proponer una mejora.
+body:
+  - type: markdown
+    attributes:
+      value: "No incluyas tus recorridos reales ni otros datos personales. Si hace falta un ejemplo, invéntalo."
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options:
+        - Algo no funciona
+        - Problema de accesibilidad
+        - Propuesta de mejora
+        - Pregunta
+    validations:
+      required: true
+  - type: textarea
+    id: intencion
+    attributes:
+      label: Qué querías hacer
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Qué pasó y qué esperabas
+      description: Si usabas lector de pantalla, copia o describe lo que decía.
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para repetirlo
+      description: Indica también si ocurre siempre o solo a veces.
+  - type: dropdown
+    id: lector
+    attributes:
+      label: Lector de pantalla
+      options:
+        - NVDA
+        - JAWS
+        - Narrador
+        - Otro
+        - Ninguno
+    validations:
+      required: true
+  - type: input
+    id: version_lector
+    attributes:
+      label: Versión del lector de pantalla
+  - type: input
+    id: version_app
+    attributes:
+      label: Versión de Tu guiador
+      description: Está en el menú Ayuda, Acerca de.
+  - type: input
+    id: version_windows
+    attributes:
+      label: Versión de Windows
+      description: Se ve ejecutando winver.
