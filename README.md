@@ -112,35 +112,21 @@ Antes de proponer cambios, lee [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Publicar una versión
 
-En PowerShell, cambiando `0.1.0` por la versión que toque:
+Las releases las crea GitHub Actions (`.github/workflows/release.yml`) al subir una etiqueta. Cambiando `0.2.0` por la versión que toque:
 
-1. En una rama, pon la versión en `<Version>` de `src/TuGuiador/TuGuiador.csproj`, haz commit y fusiona en `main`.
-2. Desde `main`, sin cambios pendientes, comprueba todo y repasa la lista de `plan.md` con un lector de pantalla:
+1. En una rama, pon la versión en `<Version>` de `src/TuGuiador/TuGuiador.csproj` y en la orden de comprobación de la huella de este README, haz commit y fusiona en `main`.
+2. Repasa la lista de `plan.md` con un lector de pantalla. La acción compila y prueba, pero no sustituye a esa revisión.
+3. Desde `main`, sin cambios pendientes, crea la etiqueta y súbela junto con el código:
    ```powershell
-   dotnet build -warnaserror
-   dotnet test
+   git tag -a v0.2.0 -m "v0.2.0"
+   git push origin main v0.2.0
    ```
-3. Crea la etiqueta: `git tag -a v0.1.0 -m "v0.1.0"`.
-4. Genera el ejecutable, el zip y su huella:
-   ```powershell
-   $v = "0.1.0"
-   Remove-Item -Recurse -Force publicar -ErrorAction SilentlyContinue
-   dotnet publish src/TuGuiador -c Release -r win-x64 --self-contained -o publicar/win-x64 `
-     -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true `
-     -p:EnableCompressionInSingleFile=true -p:DebugType=none
-   $zip = "TuGuiador-$v-win-x64.zip"
-   Compress-Archive publicar/win-x64/TuGuiador.exe, LICENSE, README.md "publicar/$zip"
-   $hash = (Get-FileHash "publicar/$zip" -Algorithm SHA256).Hash.ToLower()
-   "$hash  $zip" | Set-Content -Encoding ascii "publicar/$zip.sha256"
-   ```
-5. Prueba el ejecutable de `publicar/win-x64`.
-6. Sube el código y la etiqueta, y crea la release:
-   ```powershell
-   git push origin main "v$v"
-   gh release create "v$v" "publicar/$zip" "publicar/$zip.sha256" --title "Tu guiador $v" --notes "Novedades. SHA-256: $hash"
-   ```
+4. En la pestaña **Actions** del repositorio, espera a que termine **Release**. Compila, pasa las pruebas, genera el zip y su huella SHA-256, y crea la release con las novedades.
+5. Descarga el zip publicado y prueba el ejecutable. Si quieres, edita las notas de la release.
 
-Una etiqueta publicada no se mueve: si algo falla, saca una versión nueva.
+La etiqueta tiene que coincidir con la versión del proyecto (`v0.2.0` con `0.2.0`); si no, la acción falla sin publicar nada. Para ensayar sin publicar, lanza **Release** a mano desde Actions con **Run workflow**.
+
+Si falla por algo pasajero, vuelve a lanzar la ejecución desde Actions. Una etiqueta publicada no se mueve: si hay que cambiar el código, saca una versión nueva.
 
 ## Licencia
 
