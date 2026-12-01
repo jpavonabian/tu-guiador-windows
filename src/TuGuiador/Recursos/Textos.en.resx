@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="nombre_app" xml:space="preserve"><value>Tu guiador</value></data>
+  <data name="aceptar" xml:space="preserve"><value>OK</value></data>
+  <data name="cancelar" xml:space="preserve"><value>Cancel</value></data>
+  <data name="cerrar_dialogo" xml:space="preserve"><value>Close</value></data>
+  <data name="menu_archivo" xml:space="preserve"><value>&amp;File</value></data>
+  <data name="menu_recorrido" xml:space="preserve"><value>&amp;Pathway</value></data>
+  <data name="menu_ayuda" xml:space="preserve"><value>&amp;Help</value></data>
+  <data name="menu_abrir" xml:space="preserve"><value>&amp;Open pathways file…</value></data>
+  <data name="menu_usar_local" xml:space="preserve"><value>Use &amp;local file</value></data>
+  <data name="menu_recargar" xml:space="preserve"><value>&amp;Reload</value></data>
+  <data name="menu_importar_archivo" xml:space="preserve"><value>&amp;Import pathways from a file…</value></data>
+  <data name="menu_exportar_todos" xml:space="preserve"><value>&amp;Export all pathways to a file…</value></data>
+  <data name="menu_ubicacion" xml:space="preserve"><value>File lo&amp;cation…</value></data>
+  <data name="menu_salir" xml:space="preserve"><value>E&amp;xit</value></data>
+  <data name="menu_nuevo" xml:space="preserve"><value>&amp;New</value></data>
+  <data name="menu_ver" xml:space="preserve"><value>&amp;View</value></data>
+  <data name="menu_editar" xml:space="preserve"><value>&amp;Edit</value></data>
+  <data name="menu_eliminar" xml:space="preserve"><value>&amp;Delete</value></data>
+  <data name="menu_copiar" xml:space="preserve"><value>&amp;Copy to clipboard</value></data>
+  <data name="menu_guardar_como" xml:space="preserve"><value>&amp;Save as file…</value></data>
+  <data name="menu_importar_portapapeles" xml:space="preserve"><value>&amp;Import from clipboard</value></data>
+  <data name="menu_atajos" xml:space="preserve"><value>&amp;Keyboard shortcuts</value></data>
+  <data name="menu_acerca" xml:space="preserve"><value>&amp;About</value></data>
+  <data name="tecla_intro" xml:space="preserve"><value>Enter</value></data>
+  <data name="tecla_supr" xml:space="preserve"><value>Del</value></data>
+  <data name="tecla_ctrl_c" xml:space="preserve"><value>Ctrl+C</value></data>
+  <data name="tecla_ctrl_v" xml:space="preserve"><value>Ctrl+V</value></data>
+  <data name="tecla_f2" xml:space="preserve"><value>F2</value></data>
+  <data name="listado_de_recorridos" xml:space="preserve"><value>Pathway l&amp;ist</value></data>
+  <data name="no_hay_recorridos" xml:space="preserve"><value>No pathways available. Add or import a pathway.</value></data>
+  <data name="archivo_bloqueado" xml:space="preserve"><value>This file cannot be read. Open another file, or fix it and press F5.</value></data>
+  <data name="anadir_un_recorrido" xml:space="preserve"><value>A&amp;dd a pathway</value></data>
+  <data name="importar_desde_portapapeles" xml:space="preserve"><value>Import pathway from c&amp;lipboard</value></data>
+  <data name="sin_nombre" xml:space="preserve"><value>(unnamed)</value></data>
+  <data name="eliminar_recorrido" xml:space="preserve"><value>Delete pathway</value></data>
+  <data name="confirmar_eliminar_recorrido" xml:space="preserve"><value>Do you wish to delete this pathway?</value></data>
+  <data name="eliminar" xml:space="preserve"><value>&amp;Delete</value></data>
+  <data name="descripcion" xml:space="preserve"><value>&amp;Description</value></data>
+  <data name="pasos" xml:space="preserve"><value>&amp;Steps</value></data>
+  <data name="copiar" xml:space="preserve"><value>&amp;Copy to clipboard</value></data>
+  <data name="cerrar_vista" xml:space="preserve"><value>C&amp;lose</value></data>
+  <data name="titulo_nuevo" xml:space="preserve"><value>New pathway</value></data>
+  <data name="titulo_editar" xml:space="preserve"><value>Edit pathway</value></data>
+  <data name="nombre_del_recorrido" xml:space="preserve"><value>Pathway &amp;name</value></data>
+  <data name="descripcion_del_recorrido" xml:space="preserve"><value>Pathway's d&amp;escription</value></data>
+  <data name="paso_numero" xml:space="preserve"><value>Step {0}</value></data>
+  <data name="eliminar_paso" xml:space="preserve"><value>Delete step {0}</value></data>
+  <data name="anadir_paso" xml:space="preserve"><value>&amp;Add step</value></data>
+  <data name="anadir_recorrido" xml:space="preserve"><value>Add &amp;pathway</value></data>
+  <data name="guardar_recorrido" xml:space="preserve"><value>&amp;Save pathway</value></data>
+  <data name="cerrar" xml:space="preserve"><value>&amp;Close</value></data>
+  <data name="descartar_titulo" xml:space="preserve"><value>Discard changes?</value></data>
+  <data name="descartar_mensaje" xml:space="preserve"><value>If you close now, any unsaved changes will be lost.</value></data>
+  <data name="descartar" xml:space="preserve"><value>&amp;Discard</value></data>
+  <data name="seguir_editando" xml:space="preserve"><value>&amp;Keep editing</value></data>
+  <data name="conflicto_titulo" xml:space="preserve"><value>The file has changed</value></data>
+  <data name="conflicto_mensaje" xml:space="preserve"><value>The file has changed or disappeared since it was opened. Reload discards the change you were about to save. Overwrite saves your version and keeps a copy of the one on disk next to the file, ending in “.copia”.</value></data>
+  <data name="recargar" xml:space="preserve"><value>&amp;Reload</value></data>
+  <data name="sobrescribir" xml:space="preserve"><value>&amp;Overwrite</value></data>
+  <data name="error_guardar_titulo" xml:space="preserve"><value>Saving error</value></data>
+  <data name="error_guardar_mensaje" xml:space="preserve"><value>The changes could not be saved. {0}</value></data>
+  <data name="error_ilegible_guardar" xml:space="preserve"><value>The file cannot be read, so nothing is saved to it. The file has not been changed.</value></data>
+  <data name="error_no_encontrado" xml:space="preserve"><value>That pathway is no longer in the list. Nothing has been changed.</value></data>
+  <data name="error_abrir_titulo" xml:space="preserve"><value>Opening error</value></data>
+  <data name="error_abrir_ilegible" xml:space="preserve"><value>The file is not a valid pathways file. It has not been changed. {0}</value></data>
+  <data name="error_abrir_no_existe" xml:space="preserve"><value>The file cannot be found: {0}</value></data>
+  <data name="error_abrir_acceso" xml:space="preserve"><value>The file cannot be accessed. {0}</value></data>
+  <data name="no_disponible_titulo" xml:space="preserve"><value>File not available</value></data>
+  <data name="no_disponible_mensaje" xml:space="preserve"><value>The last file used cannot be opened: {0}</value></data>
+  <data name="reintentar" xml:space="preserve"><value>&amp;Try again</value></data>
+  <data name="elegir_otro" xml:space="preserve"><value>&amp;Choose another file…</value></data>
+  <data name="usar_local" xml:space="preserve"><value>Use &amp;local file</value></data>
+  <data name="bloqueado_mensaje" xml:space="preserve"><value>The file cannot be read: {0}
+It has not been changed and nothing will be saved to it. {1}</value></data>
+  <data name="bloqueado_copia" xml:space="preserve"><value>A copy has been saved next to it, ending in “.corrupto”.</value></data>
+  <data name="suelto_titulo" xml:space="preserve"><value>Single pathway</value></data>
+  <data name="suelto_mensaje" xml:space="preserve"><value>The file contains a single pathway, not a list. Do you want to import it into the current file?</value></data>
+  <data name="importar" xml:space="preserve"><value>&amp;Import</value></data>
+  <data name="exito_importar_titulo" xml:space="preserve"><value>Importing successful</value></data>
+  <data name="exito_importar_mensaje" xml:space="preserve"><value>Pathway imported correctly.</value></data>
+  <data name="exito_importar_archivo_mensaje" xml:space="preserve"><value>Pathways imported correctly.</value></data>
+  <data name="error_importar_titulo" xml:space="preserve"><value>Importing error</value></data>
+  <data name="error_importar_mensaje" xml:space="preserve"><value>Pathway could not be imported correctly.</value></data>
+  <data name="error_importar_archivo_mensaje" xml:space="preserve"><value>The file could not be imported. Your pathways have not been changed.</value></data>
+  <data name="copiado_titulo" xml:space="preserve"><value>Pathway copied</value></data>
+  <data name="copiado_mensaje" xml:space="preserve"><value>The pathway has been copied to the clipboard.</value></data>
+  <data name="guardar_como_archivo" xml:space="preserve"><value>&amp;Save as file…</value></data>
+  <data name="error_portapapeles_titulo" xml:space="preserve"><value>Clipboard error</value></data>
+  <data name="error_copiar_mensaje" xml:space="preserve"><value>Could not copy to the clipboard.</value></data>
+  <data name="exito_exportar_titulo" xml:space="preserve"><value>Export successful</value></data>
+  <data name="exito_exportar_mensaje" xml:space="preserve"><value>File saved to: {0}</value></data>
+  <data name="error_exportar_titulo" xml:space="preserve"><value>Exporting error</value></data>
+  <data name="error_exportar_mensaje" xml:space="preserve"><value>The file could not be saved. {0}</value></data>
+  <data name="error_exportar_activo" xml:space="preserve"><value>That is the file currently open. Choose another name or folder.</value></data>
+  <data name="ubicacion_titulo" xml:space="preserve"><value>File location</value></data>
+  <data name="ubicacion_mensaje" xml:space="preserve"><value>The open file is: {0}</value></data>
+  <data name="ubicacion_sin_crear" xml:space="preserve"><value>The file does not exist yet. It will be created when the first pathway is saved, at: {0}</value></data>
+  <data name="copiar_ruta" xml:space="preserve"><value>Copy &amp;path</value></data>
+  <data name="abrir_carpeta" xml:space="preserve"><value>Open &amp;folder</value></data>
+  <data name="error_carpeta" xml:space="preserve"><value>The folder could not be opened. {0}</value></data>
+  <data name="filtro_json" xml:space="preserve"><value>Pathway files (*.json)|*.json|All files (*.*)|*.*</value></data>
+  <data name="nombre_archivo_recorrido" xml:space="preserve"><value>pathway</value></data>
+  <data name="atajos_titulo" xml:space="preserve"><value>Keyboard shortcuts</value></data>
+  <data name="atajos_mensaje" xml:space="preserve"><value>In the list:
+Enter: view the pathway
+F2: edit
+Delete: delete
+Ctrl+C: copy to clipboard
+Ctrl+V: import from clipboard
+Applications key or Shift+F10: pathway menu
+
+In the main window:
+Ctrl+N: new pathway
+Ctrl+O: open file
+F5: reload
+
+When creating or editing:
+Ctrl+Enter: save
+Escape: close</value></data>
+  <data name="acerca_titulo" xml:space="preserve"><value>About Tu guiador</value></data>
+  <data name="acerca_mensaje" xml:space="preserve"><value>Tu guiador {0}
+Free software under the GPL-3.0 license or later.
+Be very careful when following directions. Only add and follow pathways from people you trust.</value></data>
+</root>

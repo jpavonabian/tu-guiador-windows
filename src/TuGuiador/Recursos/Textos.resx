@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="nombre_app" xml:space="preserve"><value>Tu guiador</value></data>
+  <data name="aceptar" xml:space="preserve"><value>Aceptar</value></data>
+  <data name="cancelar" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="cerrar_dialogo" xml:space="preserve"><value>Cerrar</value></data>
+  <data name="menu_archivo" xml:space="preserve"><value>&amp;Archivo</value></data>
+  <data name="menu_recorrido" xml:space="preserve"><value>&amp;Recorrido</value></data>
+  <data name="menu_ayuda" xml:space="preserve"><value>A&amp;yuda</value></data>
+  <data name="menu_abrir" xml:space="preserve"><value>&amp;Abrir archivo de recorridos…</value></data>
+  <data name="menu_usar_local" xml:space="preserve"><value>Usar archivo &amp;local</value></data>
+  <data name="menu_recargar" xml:space="preserve"><value>&amp;Recargar</value></data>
+  <data name="menu_importar_archivo" xml:space="preserve"><value>&amp;Importar recorridos desde un archivo…</value></data>
+  <data name="menu_exportar_todos" xml:space="preserve"><value>&amp;Exportar todos los recorridos a un archivo…</value></data>
+  <data name="menu_ubicacion" xml:space="preserve"><value>&amp;Ubicación del archivo…</value></data>
+  <data name="menu_salir" xml:space="preserve"><value>&amp;Salir</value></data>
+  <data name="menu_nuevo" xml:space="preserve"><value>&amp;Nuevo</value></data>
+  <data name="menu_ver" xml:space="preserve"><value>&amp;Ver</value></data>
+  <data name="menu_editar" xml:space="preserve"><value>&amp;Editar</value></data>
+  <data name="menu_eliminar" xml:space="preserve"><value>E&amp;liminar</value></data>
+  <data name="menu_copiar" xml:space="preserve"><value>&amp;Copiar al portapapeles</value></data>
+  <data name="menu_guardar_como" xml:space="preserve"><value>&amp;Guardar como archivo…</value></data>
+  <data name="menu_importar_portapapeles" xml:space="preserve"><value>&amp;Importar desde el portapapeles</value></data>
+  <data name="menu_atajos" xml:space="preserve"><value>A&amp;tajos de teclado</value></data>
+  <data name="menu_acerca" xml:space="preserve"><value>&amp;Acerca de</value></data>
+  <data name="tecla_intro" xml:space="preserve"><value>Intro</value></data>
+  <data name="tecla_supr" xml:space="preserve"><value>Supr</value></data>
+  <data name="tecla_ctrl_c" xml:space="preserve"><value>Ctrl+C</value></data>
+  <data name="tecla_ctrl_v" xml:space="preserve"><value>Ctrl+V</value></data>
+  <data name="tecla_f2" xml:space="preserve"><value>F2</value></data>
+  <data name="listado_de_recorridos" xml:space="preserve"><value>&amp;Listado de recorridos</value></data>
+  <data name="no_hay_recorridos" xml:space="preserve"><value>No hay recorridos disponibles. Añade o importa un recorrido.</value></data>
+  <data name="archivo_bloqueado" xml:space="preserve"><value>Este archivo no se puede leer. Abre otro archivo o corrígelo y pulsa F5.</value></data>
+  <data name="anadir_un_recorrido" xml:space="preserve"><value>A&amp;ñadir un recorrido</value></data>
+  <data name="importar_desde_portapapeles" xml:space="preserve"><value>Importar un recorrido desde el &amp;portapapeles</value></data>
+  <data name="sin_nombre" xml:space="preserve"><value>(sin nombre)</value></data>
+  <data name="eliminar_recorrido" xml:space="preserve"><value>Eliminar recorrido</value></data>
+  <data name="confirmar_eliminar_recorrido" xml:space="preserve"><value>¿Deseas eliminar este recorrido?</value></data>
+  <data name="eliminar" xml:space="preserve"><value>&amp;Eliminar</value></data>
+  <data name="descripcion" xml:space="preserve"><value>&amp;Descripción</value></data>
+  <data name="pasos" xml:space="preserve"><value>&amp;Pasos</value></data>
+  <data name="copiar" xml:space="preserve"><value>&amp;Copiar al portapapeles</value></data>
+  <data name="cerrar_vista" xml:space="preserve"><value>C&amp;errar</value></data>
+  <data name="titulo_nuevo" xml:space="preserve"><value>Nuevo recorrido</value></data>
+  <data name="titulo_editar" xml:space="preserve"><value>Editar recorrido</value></data>
+  <data name="nombre_del_recorrido" xml:space="preserve"><value>&amp;Nombre del recorrido</value></data>
+  <data name="descripcion_del_recorrido" xml:space="preserve"><value>&amp;Descripción del recorrido</value></data>
+  <data name="paso_numero" xml:space="preserve"><value>Paso {0}</value></data>
+  <data name="eliminar_paso" xml:space="preserve"><value>Eliminar paso {0}</value></data>
+  <data name="anadir_paso" xml:space="preserve"><value>&amp;Añadir paso</value></data>
+  <data name="anadir_recorrido" xml:space="preserve"><value>Añadir &amp;recorrido</value></data>
+  <data name="guardar_recorrido" xml:space="preserve"><value>&amp;Guardar recorrido</value></data>
+  <data name="cerrar" xml:space="preserve"><value>&amp;Cerrar</value></data>
+  <data name="descartar_titulo" xml:space="preserve"><value>¿Descartar los cambios?</value></data>
+  <data name="descartar_mensaje" xml:space="preserve"><value>Si cierras ahora, se perderán los cambios que no hayas guardado.</value></data>
+  <data name="descartar" xml:space="preserve"><value>&amp;Descartar</value></data>
+  <data name="seguir_editando" xml:space="preserve"><value>&amp;Seguir editando</value></data>
+  <data name="conflicto_titulo" xml:space="preserve"><value>El archivo ha cambiado</value></data>
+  <data name="conflicto_mensaje" xml:space="preserve"><value>El archivo ha cambiado o ha desaparecido desde que se abrió. Recargar descarta el cambio que ibas a guardar. Sobrescribir guarda tu versión y deja una copia de la del disco junto al archivo, terminada en «.copia».</value></data>
+  <data name="recargar" xml:space="preserve"><value>&amp;Recargar</value></data>
+  <data name="sobrescribir" xml:space="preserve"><value>&amp;Sobrescribir</value></data>
+  <data name="error_guardar_titulo" xml:space="preserve"><value>Error al guardar</value></data>
+  <data name="error_guardar_mensaje" xml:space="preserve"><value>No se han podido guardar los cambios. {0}</value></data>
+  <data name="error_ilegible_guardar" xml:space="preserve"><value>El archivo no se puede leer, así que no se guarda nada en él. El archivo no se ha modificado.</value></data>
+  <data name="error_no_encontrado" xml:space="preserve"><value>Ese recorrido ya no está en la lista. No se ha cambiado nada.</value></data>
+  <data name="error_abrir_titulo" xml:space="preserve"><value>Error al abrir</value></data>
+  <data name="error_abrir_ilegible" xml:space="preserve"><value>El archivo no es un archivo de recorridos válido. No se ha modificado. {0}</value></data>
+  <data name="error_abrir_no_existe" xml:space="preserve"><value>No se encuentra el archivo {0}</value></data>
+  <data name="error_abrir_acceso" xml:space="preserve"><value>No se puede acceder al archivo. {0}</value></data>
+  <data name="no_disponible_titulo" xml:space="preserve"><value>Archivo no disponible</value></data>
+  <data name="no_disponible_mensaje" xml:space="preserve"><value>No se puede abrir el último archivo usado: {0}</value></data>
+  <data name="reintentar" xml:space="preserve"><value>&amp;Reintentar</value></data>
+  <data name="elegir_otro" xml:space="preserve"><value>&amp;Elegir otro archivo…</value></data>
+  <data name="usar_local" xml:space="preserve"><value>Usar archivo &amp;local</value></data>
+  <data name="bloqueado_mensaje" xml:space="preserve"><value>No se puede leer el archivo {0}
+No se ha modificado y no se guardará nada en él. {1}</value></data>
+  <data name="bloqueado_copia" xml:space="preserve"><value>Se ha guardado una copia junto a él, terminada en «.corrupto».</value></data>
+  <data name="suelto_titulo" xml:space="preserve"><value>Un solo recorrido</value></data>
+  <data name="suelto_mensaje" xml:space="preserve"><value>El archivo contiene un solo recorrido, no una lista. ¿Quieres importarlo al archivo actual?</value></data>
+  <data name="importar" xml:space="preserve"><value>&amp;Importar</value></data>
+  <data name="exito_importar_titulo" xml:space="preserve"><value>Importación exitosa</value></data>
+  <data name="exito_importar_mensaje" xml:space="preserve"><value>El recorrido se ha importado correctamente.</value></data>
+  <data name="exito_importar_archivo_mensaje" xml:space="preserve"><value>Los recorridos se han importado correctamente.</value></data>
+  <data name="error_importar_titulo" xml:space="preserve"><value>Error al importar</value></data>
+  <data name="error_importar_mensaje" xml:space="preserve"><value>El recorrido no se ha podido importar correctamente.</value></data>
+  <data name="error_importar_archivo_mensaje" xml:space="preserve"><value>No se ha podido importar el archivo. Tus recorridos no se han modificado.</value></data>
+  <data name="copiado_titulo" xml:space="preserve"><value>Recorrido copiado</value></data>
+  <data name="copiado_mensaje" xml:space="preserve"><value>El recorrido se ha copiado al portapapeles.</value></data>
+  <data name="guardar_como_archivo" xml:space="preserve"><value>&amp;Guardar como archivo…</value></data>
+  <data name="error_portapapeles_titulo" xml:space="preserve"><value>Error del portapapeles</value></data>
+  <data name="error_copiar_mensaje" xml:space="preserve"><value>No se ha podido copiar al portapapeles.</value></data>
+  <data name="exito_exportar_titulo" xml:space="preserve"><value>Exportación completada</value></data>
+  <data name="exito_exportar_mensaje" xml:space="preserve"><value>Archivo guardado en: {0}</value></data>
+  <data name="error_exportar_titulo" xml:space="preserve"><value>Error al exportar</value></data>
+  <data name="error_exportar_mensaje" xml:space="preserve"><value>No se ha podido guardar el archivo. {0}</value></data>
+  <data name="error_exportar_activo" xml:space="preserve"><value>Ese es el archivo que está abierto. Elige otro nombre u otra carpeta.</value></data>
+  <data name="ubicacion_titulo" xml:space="preserve"><value>Ubicación del archivo</value></data>
+  <data name="ubicacion_mensaje" xml:space="preserve"><value>El archivo abierto es: {0}</value></data>
+  <data name="ubicacion_sin_crear" xml:space="preserve"><value>El archivo todavía no existe. Se creará al guardar el primer recorrido en: {0}</value></data>
+  <data name="copiar_ruta" xml:space="preserve"><value>Copiar &amp;ruta</value></data>
+  <data name="abrir_carpeta" xml:space="preserve"><value>Abrir &amp;carpeta</value></data>
+  <data name="error_carpeta" xml:space="preserve"><value>No se ha podido abrir la carpeta. {0}</value></data>
+  <data name="filtro_json" xml:space="preserve"><value>Archivos de recorridos (*.json)|*.json|Todos los archivos (*.*)|*.*</value></data>
+  <data name="nombre_archivo_recorrido" xml:space="preserve"><value>recorrido</value></data>
+  <data name="atajos_titulo" xml:space="preserve"><value>Atajos de teclado</value></data>
+  <data name="atajos_mensaje" xml:space="preserve"><value>En la lista:
+Intro: ver el recorrido
+F2: editar
+Supr: eliminar
+Ctrl+C: copiar al portapapeles
+Ctrl+V: importar desde el portapapeles
+Tecla Aplicaciones o Mayús+F10: menú del recorrido
+
+En la ventana principal:
+Ctrl+N: nuevo recorrido
+Ctrl+O: abrir archivo
+F5: recargar
+
+Al crear o editar:
+Ctrl+Intro: guardar
+Escape: cerrar</value></data>
+  <data name="acerca_titulo" xml:space="preserve"><value>Acerca de Tu guiador</value></data>
+  <data name="acerca_mensaje" xml:space="preserve"><value>Tu guiador {0}
+Software libre con licencia GPL-3.0 o posterior.
+Ten mucho cuidado al seguir instrucciones. Añade y sigue solo recorridos de gente de confianza.</value></data>
+</root>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/TuGuiador/TuGuiador.csproj" />
+  <Project Path="tests/TuGuiador.Tests/TuGuiador.Tests.csproj" />
+</Solution>
