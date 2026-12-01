@@ -1,0 +1,27 @@
+# En cada pull request (incluidas las de Dependabot): compila y prueba.
+name: CI
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  compilar-y-probar:
+    runs-on: windows-latest
+    steps:
+      # Acciones fijadas por commit: una etiqueta ajena que cambie no altera la compilación.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Compilar
+        run: dotnet build -warnaserror
+
+      - name: Probar
+        run: dotnet test --no-build
