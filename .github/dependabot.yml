@@ -1,0 +1,19 @@
+# Avisos de versiones nuevas: un grupo por ecosistema, una vez al mes.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      acciones:
+        patterns: ["*"]
+
+  # Solo los tests usan paquetes NuGet; la app no usa ninguno.
+  - package-ecosystem: nuget
+    directory: /tests/TuGuiador.Tests
+    schedule:
+      interval: monthly
+    groups:
+      pruebas:
+        patterns: ["*"]
